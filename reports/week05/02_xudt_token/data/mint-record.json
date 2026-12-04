@@ -1,0 +1,11 @@
+{
+  "txHash": "0x08d7c4fbc7e3dae548dfef0ed2a9139285bfb7f736f5df7d8e6df5950f852e16",
+  "outputIndex": 0,
+  "typeHash": "0x52f1ff68376303ac8bed54067ee5f3255710feb8a7cc6437e167eafde7aa7400",
+  "codeHash": "0x1a1e4fef34f5982906f745b048fe7b1089647e82346074e0f32c2ece26cf6b1e",
+  "hashType": "type",
+  "args": "0xe57ac3b897ab93d1fe14278992d43b12258dee7d8e06d43a6ccb7826aeac726e00000000",
+  "ownerLockHash": "0xe57ac3b897ab93d1fe14278992d43b12258dee7d8e06d43a6ccb7826aeac726e",
+  "amount": "2000000000000",
+  "data": "0x00204aa9d10100000000000000000000"
+}

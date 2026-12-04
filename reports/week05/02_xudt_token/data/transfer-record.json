@@ -1,0 +1,9 @@
+{
+  "txHash": "0xc1df83013ac8aa3164225602bfce29d8f8abbadfff54843fcf11540a9598a8ec",
+  "mintTxHash": "0x08d7c4fbc7e3dae548dfef0ed2a9139285bfb7f736f5df7d8e6df5950f852e16",
+  "typeHash": "0x52f1ff68376303ac8bed54067ee5f3255710feb8a7cc6437e167eafde7aa7400",
+  "receiverIndex": 0,
+  "issuerIndex": 1,
+  "transferred": "500000000000",
+  "change": "1500000000000"
+}

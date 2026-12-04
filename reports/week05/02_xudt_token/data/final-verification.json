@@ -1,0 +1,15 @@
+{
+  "network": "ckb_dev",
+  "token": "CKBE",
+  "standard": "xUDT",
+  "decimals": 8,
+  "typeHash": "0x52f1ff68376303ac8bed54067ee5f3255710feb8a7cc6437e167eafde7aa7400",
+  "mintTxHash": "0x08d7c4fbc7e3dae548dfef0ed2a9139285bfb7f736f5df7d8e6df5950f852e16",
+  "transferTxHash": "0xc1df83013ac8aa3164225602bfce29d8f8abbadfff54843fcf11540a9598a8ec",
+  "initialSupply": "20000",
+  "currentSupply": "20000",
+  "issuerBalance": "15000",
+  "receiverBalance": "5000",
+  "liveTokenCells": 2,
+  "result": "SUCCESS"
+}
