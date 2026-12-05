@@ -1,0 +1,14 @@
+// CKBuilder - Week 04
+// Lesson 06: Molecule Serialization
+
+array Uint32 [byte; 4];
+array Uint64 [byte; 8];
+
+vector Bytes <byte>;
+
+table BuilderProfile {
+    id: Uint32,
+    score: Uint64,
+    name: Bytes,
+    active: byte,
+}

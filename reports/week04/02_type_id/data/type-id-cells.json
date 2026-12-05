@@ -1,0 +1,17 @@
+{
+  "txHash": "0x216ee49c7ec60fe16eac297b92c2e981e21b1ac995808b5a2c8cf694cdc51210",
+  "cells": [
+    {
+      "index": 0,
+      "typeId": "0x518286c4b9d2493edf4b44ba5f8148c9144eaa1a32f4816739440fddb4440b0e",
+      "scriptHash": "0xdae09102faf07077b1533a69e4674fc0a4632ba111738e17dee43e14a9899b9a",
+      "data": "CKBuilder Cell A v1"
+    },
+    {
+      "index": 1,
+      "typeId": "0x9e19ae76bb416c024a86487b18e0e56fd1fd5b0ff5a87f05bcff6c0846633e18",
+      "scriptHash": "0xd7b7353949d2a23898fef3abfcc1cb413106c2f4914ea1320854ec8d2b6812b7",
+      "data": "CKBuilder Cell B v1"
+    }
+  ]
+}

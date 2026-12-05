@@ -10,6 +10,8 @@ target/
 coverage/
 *.tsbuildinfo
 .cache/
+.eslintcache
+.stylelintcache
 
 # Python environment and bytecode
 .venv/
@@ -18,3 +20,33 @@ __pycache__/
 
 # Logs
 *.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local editor settings and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files, backups, and patch leftovers
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# Local environment configuration; keep shareable templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
