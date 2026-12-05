@@ -1,0 +1,11 @@
+{
+  "network": "ckb_dev",
+  "symbol": "CKBA",
+  "typeHash": "0x5e71235be2bfe33b13a4360660d6a0679c57251ffd6a6e78d2d95f9888de0efa",
+  "liveCells": 2,
+  "initialSupply": "1000000000000",
+  "currentSupply": "1000000000000",
+  "issuerBalance": "750000000000",
+  "receiverBalance": "250000000000",
+  "difference": "0"
+}
