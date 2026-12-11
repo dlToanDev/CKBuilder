@@ -1,0 +1,9 @@
+{
+  "txHash": "0x093a287ec2450074d79ee3a298790c1bdcc2fd87a8596e98dfc0f573a07bc4e2",
+  "outputIndex": 0,
+  "account": 7,
+  "lockArgs": "0x532bfb946e4b108d14758ca38e6e3b4af6801996",
+  "capacity": "1000000000000",
+  "fee": "562",
+  "fundingInputs": 1
+}

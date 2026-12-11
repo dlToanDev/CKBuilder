@@ -1,0 +1,93 @@
+{
+  "lesson": "04",
+  "step": "03",
+  "title": "DAO WITHDRAW PHASE 1 & COMPENSATION (VERIFY)",
+  "generatedAt": "2026-12-11T03:36:07.184Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Phase 1 committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Deposit cell consumed by phase 1",
+      "status": "PASS"
+    },
+    {
+      "name": "Header deps include deposit block",
+      "status": "PASS"
+    },
+    {
+      "name": "Same lock/type, same capacity",
+      "status": "PASS"
+    },
+    {
+      "name": "Data = deposit block number (u64 LE)",
+      "status": "PASS",
+      "detail": "0xf540000000000000"
+    },
+    {
+      "name": "Withdrawing cell live (or consumed by phase 2)",
+      "status": "PASS",
+      "detail": "CLAIMED"
+    },
+    {
+      "name": "Local formula = node RPC",
+      "status": "PASS"
+    },
+    {
+      "name": "Local formula = CCC calcDaoProfit",
+      "status": "PASS",
+      "detail": "CCC 473402 shannons"
+    },
+    {
+      "name": "Claim epoch matches CCC calcDaoClaimEpoch",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "withdraw": {
+      "record": {
+        "txHash": "0x6f4ea3f7b252c66518bed6546ed1d6db7a43599d49609fea3e735e6916948c10",
+        "outputIndex": 0,
+        "depositOutPoint": {
+          "txHash": "0x093a287ec2450074d79ee3a298790c1bdcc2fd87a8596e98dfc0f573a07bc4e2",
+          "index": 0
+        },
+        "depositBlockHash": "0xc40a1d3e4aace8ad30299fa4c3a449950832f8c324be192e53aa41ac125f9e4b",
+        "depositBlockNumber": "16629",
+        "capacity": "1000000000000",
+        "fee": "638"
+      },
+      "depositHeader": {
+        "number": "0x40f5",
+        "hash": "0xc40a1d3e4aace8ad30299fa4c3a449950832f8c324be192e53aa41ac125f9e4b",
+        "epoch": "9 1229/1800",
+        "ar": "10006422549507386"
+      },
+      "withdrawHeader": {
+        "number": "0x4102",
+        "hash": "0xf3471e44f079833796414972f92301217554832671db729558ebe1d19cc5236a",
+        "epoch": "9 1242/1800",
+        "ar": "10006427335393786"
+      },
+      "compensation": {
+        "local": {
+          "max": "1000000473402",
+          "compensation": "473402",
+          "counted": "989800000000"
+        },
+        "rpcMax": "1000000473402",
+        "ccc": "473402"
+      },
+      "maturity": {
+        "minimal": "189 1229/1800",
+        "since": "2307822150762889405",
+        "current": "192 1704/1800",
+        "reached": true,
+        "remainingEpochs": 0
+      }
+    }
+  }
+}

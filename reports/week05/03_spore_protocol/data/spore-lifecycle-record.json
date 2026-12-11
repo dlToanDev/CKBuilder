@@ -1,0 +1,15 @@
+{
+  "asset": "lifecycle",
+  "label": "CKBuilder Lifecycle Test Pass",
+  "sporeId": "0x51fd233cf0a65c7d4a4690b75db8bdb3176346612e23fafd5ca3579123785462",
+  "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596",
+  "txHash": "0x4f1c4a5e5a65a1803c0f85f58960032d01f774535900a535f98b6e87f06c5338",
+  "outputIndex": 1,
+  "ownerAccount": 5,
+  "ownerLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+  "contentType": "text/plain",
+  "content": "CKBuilder Lifecycle Test Pass | Week 05 | transfer then melt",
+  "dataHash": "0xf60be4d126b9f1b5a3c6ff4e668191e38cde7dfa6e65a36c4f92e87aa95a5146",
+  "capacity": "25600000000",
+  "fee": "1734"
+}

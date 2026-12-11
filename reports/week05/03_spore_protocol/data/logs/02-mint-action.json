@@ -1,0 +1,15 @@
+{
+  "lesson": "03",
+  "step": "02",
+  "title": "SPORE MINTING (ACTION)",
+  "generatedAt": "2026-12-11T02:30:02.374Z",
+  "finalStatus": "SKIPPED",
+  "checks": [
+    {
+      "name": "Cluster and Spores already minted",
+      "status": "SKIPPED",
+      "detail": "no new transaction sent"
+    }
+  ],
+  "evidence": {}
+}

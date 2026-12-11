@@ -1,0 +1,75 @@
+{
+  "lesson": "05",
+  "step": "01",
+  "title": "ASSET MANAGEMENT DAPP SETUP",
+  "generatedAt": "2026-12-11T03:38:29.273Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Node.js >= 20",
+      "status": "PASS",
+      "detail": "v22.23.2"
+    },
+    {
+      "name": "All dependencies installed at pinned versions",
+      "status": "PASS",
+      "detail": "17 exact pins"
+    },
+    {
+      "name": "Local Devnet (ckb_dev, not Mainnet/Testnet)",
+      "status": "PASS",
+      "detail": "ckb_dev"
+    },
+    {
+      "name": "sUDT contract cell dep live",
+      "status": "PASS",
+      "detail": "0x1bb87da347...:5"
+    },
+    {
+      "name": "xUDT contract cell dep live",
+      "status": "PASS",
+      "detail": "0x1bb87da347...:6"
+    },
+    {
+      "name": "Spore contract cell dep live",
+      "status": "PASS",
+      "detail": "0x1bb87da347...:10"
+    },
+    {
+      "name": "Cluster contract cell dep live",
+      "status": "PASS",
+      "detail": "0x1bb87da347...:11"
+    },
+    {
+      "name": "Dev-wallet key files present (outside repo)",
+      "status": "PASS"
+    },
+    {
+      "name": "Key files not group/world readable",
+      "status": "PASS"
+    },
+    {
+      "name": "Dev server bound to 127.0.0.1 (strictPort)",
+      "status": "PASS"
+    },
+    {
+      "name": "Production CSP configured",
+      "status": "PASS"
+    },
+    {
+      "name": "DEMO mint committed",
+      "status": "PASS",
+      "detail": "0x5b6e706242101f1c..."
+    },
+    {
+      "name": "DEMO type hash matches xUDT(owner #8)",
+      "status": "PASS"
+    },
+    {
+      "name": "Dev wallet service reachable",
+      "status": "SKIPPED",
+      "detail": "not running; start with npm run dev"
+    }
+  ],
+  "evidence": {}
+}

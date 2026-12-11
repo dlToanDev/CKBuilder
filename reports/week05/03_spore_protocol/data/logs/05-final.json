@@ -1,0 +1,147 @@
+{
+  "lesson": "03",
+  "step": "05",
+  "title": "SPORE SECURITY & FINAL VERIFICATION",
+  "generatedAt": "2026-12-11T03:32:55.774Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "C1 Valid SporeData encodes/decodes",
+      "status": "PASS"
+    },
+    {
+      "name": "C2 Malformed molecule caught locally",
+      "status": "PASS"
+    },
+    {
+      "name": "S0 Control: valid public Spore creation",
+      "status": "PASS",
+      "detail": "accepted, 1750394 cycles"
+    },
+    {
+      "name": "S1 Invalid SporeData molecule rejected",
+      "status": "PASS",
+      "detail": "Outputs[0].Type code 62 InvalidSporeData"
+    },
+    {
+      "name": "S2 Control: owner self-transfer of Genesis",
+      "status": "PASS",
+      "detail": "accepted, 1770469 cycles"
+    },
+    {
+      "name": "S3 Unauthorized transfer (wrong key)",
+      "status": "PASS",
+      "detail": "Inputs[0].Lock code -31 ERROR_PUBKEY_BLAKE160_HASH"
+    },
+    {
+      "name": "S4 Unauthorized melt (wrong key)",
+      "status": "PASS",
+      "detail": "Inputs[0].Lock code -31 ERROR_PUBKEY_BLAKE160_HASH"
+    },
+    {
+      "name": "S5 Content modification rejected",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code 61 ModifySporePermanentField"
+    },
+    {
+      "name": "S6 Spore ID manipulation rejected",
+      "status": "PASS",
+      "detail": "Outputs[0].Type code 63 InvalidSporeID"
+    },
+    {
+      "name": "S7 Consumed cell reuse (node resolve)",
+      "status": "PASS",
+      "detail": "TransactionFailedToResolve: Unknown OutPoint"
+    },
+    {
+      "name": "O1 Genesis Pass live, owned by #5, content intact",
+      "status": "PASS"
+    },
+    {
+      "name": "O2 Lifecycle Pass melted (no live cell)",
+      "status": "PASS"
+    },
+    {
+      "name": "O3 Cluster live, owned by #5",
+      "status": "PASS"
+    },
+    {
+      "name": "O4 Exactly the preserved Spore remains",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "results": {
+      "invalidMolecule": {
+        "control": {
+          "accepted": true,
+          "cycles": "1750394"
+        },
+        "test": {
+          "accepted": false,
+          "kind": "script",
+          "source": "Outputs[0].Type",
+          "sourceIndex": "0",
+          "errorCode": 62,
+          "scriptCodeHash": "0x7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208",
+          "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 62 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208.html#62 })"
+        }
+      },
+      "script": {
+        "ctrl": {
+          "accepted": true,
+          "cycles": "1770469"
+        },
+        "t3": {
+          "accepted": false,
+          "kind": "script",
+          "source": "Inputs[0].Lock",
+          "sourceIndex": "0",
+          "errorCode": -31,
+          "scriptCodeHash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+          "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Lock, cause: ValidationFailure: see error code -31 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8.html#-31 })"
+        },
+        "t4": {
+          "accepted": false,
+          "kind": "script",
+          "source": "Inputs[0].Lock",
+          "sourceIndex": "0",
+          "errorCode": -31,
+          "scriptCodeHash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+          "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Lock, cause: ValidationFailure: see error code -31 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8.html#-31 })"
+        },
+        "t5": {
+          "accepted": false,
+          "kind": "script",
+          "source": "Inputs[0].Type",
+          "sourceIndex": "0",
+          "errorCode": 61,
+          "scriptCodeHash": "0x7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208",
+          "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 61 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208.html#61 })"
+        },
+        "t6": {
+          "accepted": false,
+          "kind": "script",
+          "source": "Outputs[0].Type",
+          "sourceIndex": "0",
+          "errorCode": 63,
+          "scriptCodeHash": "0x7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208",
+          "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code 63 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-data-hash/7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208.html#63 })"
+        },
+        "t7": {
+          "accepted": false,
+          "kind": "resolve",
+          "message": "Client request error TransactionFailedToResolve: Unknown(OutPoint(0x331fb51febc6762261ad0f34e92b72f4c8bb1b0f497501b25279f93e0c4e80b900000000))"
+        }
+      }
+    },
+    "finalState": {
+      "genesisLive": "live",
+      "ownerSpores": [
+        "0x6d7e55495b76345e78c819388ef46465697bde2b03641370d65129ab98b8b709"
+      ],
+      "attackerSpores": [],
+      "clusterLive": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596",
+  "txHash": "0x5aa2c2e4d3a7bbaee8f28c64f3985effdf351efd53ee9af439ef9690883a2714",
+  "outputIndex": 0,
+  "ownerAccount": 5,
+  "ownerLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+  "capacity": "24100000000",
+  "fee": "990"
+}

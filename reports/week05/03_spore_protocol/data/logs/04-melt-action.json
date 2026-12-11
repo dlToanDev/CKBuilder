@@ -1,0 +1,15 @@
+{
+  "lesson": "03",
+  "step": "04",
+  "title": "SPORE MELT (ACTION)",
+  "generatedAt": "2026-12-11T02:29:46.083Z",
+  "finalStatus": "SKIPPED",
+  "checks": [
+    {
+      "name": "Melt already recorded",
+      "status": "SKIPPED",
+      "detail": "no new transaction sent"
+    }
+  ],
+  "evidence": {}
+}

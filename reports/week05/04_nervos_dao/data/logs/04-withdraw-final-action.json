@@ -1,0 +1,20 @@
+{
+  "lesson": "04",
+  "step": "04",
+  "title": "DAO WITHDRAW PHASE 2 (ACTION)",
+  "generatedAt": "2026-12-11T02:55:51.901Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Phase 2 committed",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "flow": {
+      "inputs": "1000000000000",
+      "outputs": "1000000472934",
+      "fee": "-472934"
+    }
+  }
+}

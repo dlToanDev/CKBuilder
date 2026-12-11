@@ -1,0 +1,69 @@
+{
+  "lesson": "04",
+  "step": "02",
+  "title": "NERVOS DAO DEPOSIT (VERIFY)",
+  "generatedAt": "2026-12-11T03:35:35.467Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Deposit committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Type = Nervos DAO (args empty)",
+      "status": "PASS"
+    },
+    {
+      "name": "Data = 8 zero bytes (deposit)",
+      "status": "PASS"
+    },
+    {
+      "name": "Lock = depositor #7",
+      "status": "PASS"
+    },
+    {
+      "name": "Capacity >= 102 CKB occupied",
+      "status": "PASS"
+    },
+    {
+      "name": "Funded only by plain CKB cells",
+      "status": "PASS",
+      "detail": "1 input(s)"
+    },
+    {
+      "name": "Deposit cell consumed only by phase 1 (state: WITHDRAWING)",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "deposit": {
+      "record": {
+        "txHash": "0x093a287ec2450074d79ee3a298790c1bdcc2fd87a8596e98dfc0f573a07bc4e2",
+        "outputIndex": 0,
+        "account": 7,
+        "lockArgs": "0x532bfb946e4b108d14758ca38e6e3b4af6801996",
+        "capacity": "1000000000000",
+        "fee": "562",
+        "fundingInputs": 1
+      },
+      "status": "committed",
+      "block": "16629",
+      "header": {
+        "compact_target": "0x20010000",
+        "dao": "0x8eafb5108b52dc0c3a2d89cdc98c2300dd52e4ee00f6000000bb3dc28fccff06",
+        "epoch": "0x70804cd000009",
+        "extra_hash": "0x519515cbfc32572c623872c37e781b6da4d0737c23da0e817a5d518e21b45347",
+        "hash": "0xc40a1d3e4aace8ad30299fa4c3a449950832f8c324be192e53aa41ac125f9e4b",
+        "nonce": "0x1d93b55e07e7e0b626524f8bfc1499f4",
+        "number": "0x40f5",
+        "parent_hash": "0x3e36fe2abe687be1eab57b1118843504f4e5d8574f433769eb724adab347fc55",
+        "proposals_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "timestamp": "0x1a262f39919",
+        "transactions_root": "0x8df763818d2ca43b684faa58c1f2deba435013ed7fb1d613c39d52a575f0003a",
+        "version": "0x0"
+      },
+      "liveStatus": "unknown"
+    }
+  }
+}

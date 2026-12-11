@@ -1,0 +1,43 @@
+{
+  "name": "05_asset_management_dapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lesson 05 - CKB asset management dApp (CKB, sUDT/xUDT, Spore, Nervos DAO) on local OffCKB Devnet",
+  "license": "ISC",
+  "dependencies": {
+    "@ckb-ccc/core": "1.24.0",
+    "@ckb-ccc/spore": "1.6.17",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.15.0",
+    "puppeteer-core": "26.1.0",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2"
+  },
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "devwallet": "tsx server/devwallet.ts",
+    "setup:demo-token": "tsx scripts/setup-demo-token.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "test": "node --import tsx --test tests/unit.test.ts",
+    "test:integration": "node --import tsx --test tests/integration.test.ts",
+    "test:smoke": "tsx scripts/smoke.ts",
+    "verify:setup": "tsx scripts/verify-setup.ts",
+    "verify:final": "tsx scripts/verify-final.ts"
+  }
+}

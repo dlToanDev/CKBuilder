@@ -1,0 +1,15 @@
+{
+  "asset": "genesis",
+  "label": "CKBuilder Genesis Pass",
+  "sporeId": "0x6d7e55495b76345e78c819388ef46465697bde2b03641370d65129ab98b8b709",
+  "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596",
+  "txHash": "0xb06983542ec6c00cb2a1c6291c05c23aa8c77d405ad38239eb54970942069258",
+  "outputIndex": 1,
+  "ownerAccount": 5,
+  "ownerLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+  "contentType": "text/plain",
+  "content": "CKBuilder Genesis Pass | Week 05 | preserved for Lesson 05 dApp",
+  "dataHash": "0xb35c4f9add782816b6fd94fef76e34fc879514ac35e3c5a2c6c0eaa3a295037c",
+  "capacity": "25900000000",
+  "fee": "1737"
+}

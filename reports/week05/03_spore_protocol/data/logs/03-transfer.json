@@ -1,0 +1,76 @@
+{
+  "lesson": "03",
+  "step": "03",
+  "title": "SPORE TRANSFER (VERIFY)",
+  "generatedAt": "2026-12-11T03:31:36.678Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Transfer committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Original cell consumed",
+      "status": "PASS",
+      "detail": "input of transfer, now unknown"
+    },
+    {
+      "name": "Recipient lock matches #6",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore ID unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Content unchanged (byte-identical)",
+      "status": "PASS",
+      "detail": "CKBuilder Lifecycle Test Pass ..."
+    },
+    {
+      "name": "Spore capacity unchanged",
+      "status": "PASS",
+      "detail": "256 CKB"
+    },
+    {
+      "name": "Exactly one Spore output (no duplication)",
+      "status": "PASS"
+    },
+    {
+      "name": "Fee matches record & is small",
+      "status": "PASS"
+    },
+    {
+      "name": "Transferred cell consumed only by Step 04 melt",
+      "status": "PASS",
+      "detail": "lifecycle continued"
+    }
+  ],
+  "evidence": {
+    "transfer": {
+      "record": {
+        "sporeId": "0x51fd233cf0a65c7d4a4690b75db8bdb3176346612e23fafd5ca3579123785462",
+        "txHash": "0x331fb51febc6762261ad0f34e92b72f4c8bb1b0f497501b25279f93e0c4e80b9",
+        "outputIndex": 0,
+        "fromAccount": 5,
+        "toAccount": 6,
+        "fromLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+        "toLockArgs": "0x683188bb29502ba6e702b7c650cc80707c3f8b4b",
+        "previousOutPoint": {
+          "txHash": "0x4f1c4a5e5a65a1803c0f85f58960032d01f774535900a535f98b6e87f06c5338",
+          "index": 1
+        },
+        "inputsCapacity": "4199949999995539",
+        "outputsCapacity": "4199949999994437",
+        "fee": "1102"
+      },
+      "status": "committed",
+      "block": "16529",
+      "inputsCap": "4199949999995539",
+      "outputsCap": "4199949999994437",
+      "fee": "1102",
+      "currentStatus": "unknown"
+    }
+  }
+}

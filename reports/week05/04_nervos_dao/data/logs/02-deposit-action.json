@@ -1,0 +1,14 @@
+{
+  "lesson": "04",
+  "step": "02",
+  "title": "NERVOS DAO DEPOSIT (ACTION)",
+  "generatedAt": "2026-12-11T02:34:26.548Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Deposit committed",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {}
+}

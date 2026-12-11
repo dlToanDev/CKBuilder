@@ -1,0 +1,90 @@
+{
+  "lesson": "05",
+  "step": "05",
+  "title": "DAPP FINAL VERIFICATION",
+  "generatedAt": "2026-12-11T03:45:39.999Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Local Devnet",
+      "status": "PASS",
+      "detail": "ckb_dev"
+    },
+    {
+      "name": "Typecheck (tsc --noEmit)",
+      "status": "PASS",
+      "detail": "0 errors"
+    },
+    {
+      "name": "Lint (eslint, hooks + no dangerouslySetInnerHTML)",
+      "status": "PASS",
+      "detail": "0 problems"
+    },
+    {
+      "name": "Unit tests",
+      "status": "PASS",
+      "detail": "13/13 passed"
+    },
+    {
+      "name": "Devnet integration tests (dry-run only)",
+      "status": "PASS",
+      "detail": "13/13 passed"
+    },
+    {
+      "name": "vite build",
+      "status": "PASS",
+      "detail": "built in 717ms"
+    },
+    {
+      "name": "CSP meta in built index.html",
+      "status": "PASS"
+    },
+    {
+      "name": "No dev-wallet private key in bundle",
+      "status": "PASS",
+      "detail": "4 keys checked (values not printed)"
+    },
+    {
+      "name": "Anti-framing headers (X-Frame-Options, frame-ancestors)",
+      "status": "PASS"
+    },
+    {
+      "name": "Smoke test on production build",
+      "status": "PASS",
+      "detail": "15/15 checks"
+    },
+    {
+      "name": "DEMO xUDT mint committed",
+      "status": "PASS",
+      "detail": "0x5b6e706242101f1cc98b377004b311c72ee368ad1604eeee68c077a438611bc3"
+    },
+    {
+      "name": "dApp UI token transfer committed",
+      "status": "PASS",
+      "detail": "25 DEMO #8 -> #5 0x6587335c0aa545f31e4a2b5e8021a912b1dac73a14925a586ac50ed1137ba860"
+    },
+    {
+      "name": "dApp UI Spore mint committed",
+      "status": "PASS",
+      "detail": "#7 0x1d2610193ee4c462a377f460ed16d91949c5bf9c7596c814d71e7e034e98b15a"
+    },
+    {
+      "name": "Lesson 03 Genesis Pass still live (not melted by the dApp)",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "tests": {
+      "unit": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0
+      },
+      "integration": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0
+      }
+    }
+  }
+}

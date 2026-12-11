@@ -1,0 +1,117 @@
+{
+  "lesson": "03",
+  "step": "01",
+  "title": "SPORE ENVIRONMENT SETUP & CONFIGURATION",
+  "generatedAt": "2026-12-11T03:29:28.978Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "SDK compatibility",
+      "status": "PASS",
+      "detail": "spore requires core 1.24.0"
+    },
+    {
+      "name": "Local Devnet identity",
+      "status": "PASS",
+      "detail": "not mainnet/testnet genesis"
+    },
+    {
+      "name": "Dev accounts funded",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore cell dep live",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore code hash = blake2b(binary)",
+      "status": "PASS"
+    },
+    {
+      "name": "Cluster cell dep live",
+      "status": "PASS"
+    },
+    {
+      "name": "Cluster code hash = blake2b(binary)",
+      "status": "PASS"
+    },
+    {
+      "name": "SporeData round trip",
+      "status": "PASS"
+    },
+    {
+      "name": "Public Spore (no Cluster) round trip",
+      "status": "PASS"
+    },
+    {
+      "name": "ClusterData round trip",
+      "status": "PASS",
+      "detail": "115 bytes"
+    },
+    {
+      "name": "Invalid encodings rejected",
+      "status": "PASS",
+      "detail": "4/4 malformed + bad MIME"
+    },
+    {
+      "name": "Capacity matches CCC",
+      "status": "PASS",
+      "detail": "CCC 259 CKB"
+    }
+  ],
+  "evidence": {
+    "environment": {
+      "node": "v22.23.2",
+      "npm": "10.9.8",
+      "core": "1.24.0",
+      "spore": "1.6.17"
+    },
+    "identity": {
+      "chain": "ckb_dev",
+      "genesisHash": "0xb15fa8a50781f3a8bf84759682e2ce4027b7ae5361df45e8b68855ee413104be",
+      "tipNumber": "346424",
+      "epoch": "192 1624/1800",
+      "nodeVersion": "0.208.0 (585395c 2026-07-14)"
+    },
+    "contracts": {
+      "Spore": {
+        "codeHash": "0x7e8bf78a62232caa2f5d47e691e8db1a90d05e93dc6828ad3cb935c01ec6d208",
+        "hashType": "data2",
+        "cellDep": {
+          "txHash": "0x1bb87da347a776a927ab6593e1e10304ca195f8e24279f039008d5e3115b1bf7",
+          "index": "10"
+        },
+        "binaryBytes": 76800
+      },
+      "Cluster": {
+        "codeHash": "0x7366a61534fa7c7e6225ecc0d828ea3b5366adec2b58206f2ee84995fe030075",
+        "hashType": "data2",
+        "cellDep": {
+          "txHash": "0x1bb87da347a776a927ab6593e1e10304ca195f8e24279f039008d5e3115b1bf7",
+          "index": "11"
+        },
+        "binaryBytes": 46848
+      }
+    },
+    "encoding": {
+      "sporeDataHex": "0x85000000100000001e000000610000000a000000746578742f706c61696e3f000000434b4275696c6465722047656e657369732050617373207c205765656b203035207c2070726573657276656420666f72204c6573736f6e2030352064417070200000009f0a1ce67e83fcef3fdeb3035772fa3f6c4b2c27ea4bbc8ea0fd6a4489f68502",
+      "clusterDataHex": "0x73000000100000002c0000007300000018000000434b4275696c646572205765656b203035205061737365734300000053706f72652050726f746f636f6c206c6966656379636c6520707261637469636520636f6c6c656374696f6e206f6e206c6f63616c204f6666434b42204465766e6574",
+      "decoded": {
+        "contentType": "text/plain",
+        "content": "CKBuilder Genesis Pass | Week 05 | preserved for Lesson 05 dApp",
+        "contentBytes": 63,
+        "clusterId": "0x9f0a1ce67e83fcef3fdeb3035772fa3f6c4b2c27ea4bbc8ea0fd6a4489f68502"
+      }
+    },
+    "capacity": {
+      "spore": {
+        "bytes": 259,
+        "shannons": "25900000000"
+      },
+      "cluster": {
+        "bytes": 241,
+        "shannons": "24100000000"
+      }
+    }
+  }
+}

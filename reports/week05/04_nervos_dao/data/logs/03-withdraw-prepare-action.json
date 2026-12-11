@@ -1,0 +1,14 @@
+{
+  "lesson": "04",
+  "step": "03",
+  "title": "DAO WITHDRAW PHASE 1 (ACTION)",
+  "generatedAt": "2026-12-11T02:35:33.295Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Phase 1 committed",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {}
+}

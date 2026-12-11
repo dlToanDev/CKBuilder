@@ -1,0 +1,9 @@
+{
+  "txHash": "0x6587335c0aa545f31e4a2b5e8021a912b1dac73a14925a586ac50ed1137ba860",
+  "token": "DEMO",
+  "amount": "25",
+  "from": 8,
+  "to": 5,
+  "via": "dApp UI (headless Chrome)",
+  "at": "2026-12-11T02:58:22.023Z"
+}

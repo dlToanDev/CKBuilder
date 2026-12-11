@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-11T03:45:39.914Z",
+  "url": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "Network identified as ckb_dev",
+      "ok": true
+    },
+    {
+      "name": "Wallet connect #8 + balance dashboard",
+      "ok": true
+    },
+    {
+      "name": "Token module lists DEMO xUDT",
+      "ok": true
+    },
+    {
+      "name": "Invalid recipient rejected before building",
+      "ok": true
+    },
+    {
+      "name": "Excess decimals rejected (integer-safe parsing)",
+      "ok": true
+    },
+    {
+      "name": "Transaction preview shows fee and recipient",
+      "ok": true
+    },
+    {
+      "name": "Review cancelled: nothing signed or sent",
+      "ok": true
+    },
+    {
+      "name": "Spore gallery decodes Genesis Pass (#5)",
+      "ok": true
+    },
+    {
+      "name": "Melt requires explicit dialog (button present, no auto-melt)",
+      "ok": true
+    },
+    {
+      "name": "DAO module shows deposit + withdrawing cells",
+      "ok": true
+    },
+    {
+      "name": "DAO maturity shown as PENDING or MATURE (never completed)",
+      "ok": true
+    },
+    {
+      "name": "Mobile layout (390px) has no horizontal overflow",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "Deep link ?account=8#tokens connects via dev wallet",
+      "ok": true
+    },
+    {
+      "name": "No inline script/iframe/object injected",
+      "ok": true
+    },
+    {
+      "name": "No browser console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

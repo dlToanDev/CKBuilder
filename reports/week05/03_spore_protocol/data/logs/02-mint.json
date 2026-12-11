@@ -1,0 +1,175 @@
+{
+  "lesson": "03",
+  "step": "02",
+  "title": "SPORE MINTING & OWNERSHIP (VERIFY)",
+  "generatedAt": "2026-12-11T03:30:47.422Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Cluster record present",
+      "status": "PASS",
+      "detail": "data/cluster-record.json"
+    },
+    {
+      "name": "Cluster tx committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Cluster live & owned by owner",
+      "status": "PASS"
+    },
+    {
+      "name": "Mint tx committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Spore type script",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore ID = type args (32 B)",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore ID = hashTypeId(input0, index)",
+      "status": "PASS"
+    },
+    {
+      "name": "Minted to owner lock",
+      "status": "PASS"
+    },
+    {
+      "name": "Content integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "Cluster link",
+      "status": "PASS"
+    },
+    {
+      "name": "Capacity >= occupied",
+      "status": "PASS"
+    },
+    {
+      "name": "Mint output live",
+      "status": "PASS",
+      "detail": "still with original owner"
+    },
+    {
+      "name": "Mint tx committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Spore type script",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore ID = type args (32 B)",
+      "status": "PASS"
+    },
+    {
+      "name": "Spore ID = hashTypeId(input0, index)",
+      "status": "PASS"
+    },
+    {
+      "name": "Minted to owner lock",
+      "status": "PASS"
+    },
+    {
+      "name": "Content integrity",
+      "status": "PASS"
+    },
+    {
+      "name": "Cluster link",
+      "status": "PASS"
+    },
+    {
+      "name": "Capacity >= occupied",
+      "status": "PASS"
+    },
+    {
+      "name": "Mint output consumed only by Step 03 transfer",
+      "status": "PASS",
+      "detail": "tx 0x331fb51febc6... block 16529"
+    }
+  ],
+  "evidence": {
+    "mint": {
+      "cluster": {
+        "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596",
+        "txHash": "0x5aa2c2e4d3a7bbaee8f28c64f3985effdf351efd53ee9af439ef9690883a2714",
+        "outputIndex": 0,
+        "ownerAccount": 5,
+        "ownerLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+        "capacity": "24100000000",
+        "fee": "990",
+        "status": "committed",
+        "block": "16509",
+        "live": true
+      },
+      "genesis": {
+        "record": {
+          "asset": "genesis",
+          "label": "CKBuilder Genesis Pass",
+          "sporeId": "0x6d7e55495b76345e78c819388ef46465697bde2b03641370d65129ab98b8b709",
+          "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596",
+          "txHash": "0xb06983542ec6c00cb2a1c6291c05c23aa8c77d405ad38239eb54970942069258",
+          "outputIndex": 1,
+          "ownerAccount": 5,
+          "ownerLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+          "contentType": "text/plain",
+          "content": "CKBuilder Genesis Pass | Week 05 | preserved for Lesson 05 dApp",
+          "dataHash": "0xb35c4f9add782816b6fd94fef76e34fc879514ac35e3c5a2c6c0eaa3a295037c",
+          "capacity": "25900000000",
+          "fee": "1737"
+        },
+        "status": "committed",
+        "block": "16512",
+        "lifecycle": "LIVE",
+        "decoded": {
+          "contentType": "text/plain",
+          "content": "CKBuilder Genesis Pass | Week 05 | preserved for Lesson 05 dApp",
+          "contentBytes": 63,
+          "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596"
+        },
+        "minCapacity": {
+          "bytes": 259,
+          "shannons": "25900000000"
+        }
+      },
+      "lifecycle": {
+        "record": {
+          "asset": "lifecycle",
+          "label": "CKBuilder Lifecycle Test Pass",
+          "sporeId": "0x51fd233cf0a65c7d4a4690b75db8bdb3176346612e23fafd5ca3579123785462",
+          "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596",
+          "txHash": "0x4f1c4a5e5a65a1803c0f85f58960032d01f774535900a535f98b6e87f06c5338",
+          "outputIndex": 1,
+          "ownerAccount": 5,
+          "ownerLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+          "contentType": "text/plain",
+          "content": "CKBuilder Lifecycle Test Pass | Week 05 | transfer then melt",
+          "dataHash": "0xf60be4d126b9f1b5a3c6ff4e668191e38cde7dfa6e65a36c4f92e87aa95a5146",
+          "capacity": "25600000000",
+          "fee": "1734"
+        },
+        "status": "committed",
+        "block": "16515",
+        "lifecycle": "CONSUMED by 0x331fb51febc6...",
+        "decoded": {
+          "contentType": "text/plain",
+          "content": "CKBuilder Lifecycle Test Pass | Week 05 | transfer then melt",
+          "contentBytes": 60,
+          "clusterId": "0x0c4cda4599050666e98f74da6b55bd4f1b48d54e717cb1b4f519cfe2a916a596"
+        },
+        "minCapacity": {
+          "bytes": 256,
+          "shannons": "25600000000"
+        }
+      }
+    }
+  }
+}

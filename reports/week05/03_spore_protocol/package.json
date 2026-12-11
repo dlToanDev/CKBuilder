@@ -1,0 +1,33 @@
+{
+  "name": "03_spore_protocol",
+  "version": "1.0.0",
+  "description": "Lesson 03 - Spore Protocol and asset lifecycle on local OffCKB Devnet",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "verify:setup": "tsx src/01-verify-setup.ts",
+    "mint": "tsx src/02-mint.ts",
+    "verify:mint": "tsx src/02-verify-mint.ts",
+    "transfer": "tsx src/03-transfer.ts",
+    "verify:transfer": "tsx src/03-verify-transfer.ts",
+    "melt": "tsx src/04-melt.ts",
+    "verify:melt": "tsx src/04-verify-melt.ts",
+    "verify:final": "tsx src/05-verify-final.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ckb-ccc/core": "^1.24.0",
+    "@ckb-ccc/spore": "^1.6.17"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "lesson": "03",
+  "step": "03",
+  "title": "SPORE TRANSFER (ACTION)",
+  "generatedAt": "2026-12-11T02:29:43.165Z",
+  "finalStatus": "SKIPPED",
+  "checks": [
+    {
+      "name": "Transfer already recorded",
+      "status": "SKIPPED",
+      "detail": "no new transaction sent"
+    }
+  ],
+  "evidence": {}
+}

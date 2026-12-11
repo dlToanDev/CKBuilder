@@ -1,0 +1,29 @@
+{
+  "name": "04_nervos_dao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lesson 04 - Nervos DAO deposit, withdrawal and compensation on local OffCKB Devnet",
+  "license": "ISC",
+  "dependencies": {
+    "@ckb-ccc/core": "^1.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "verify:setup": "tsx src/01-verify-setup.ts",
+    "deposit": "tsx src/02-deposit.ts",
+    "deposit:fixture": "tsx src/02-deposit.ts --fixture",
+    "verify:deposit": "tsx src/02-verify-deposit.ts",
+    "withdraw-prepare": "tsx src/03-withdraw-prepare.ts",
+    "verify:withdraw-prepare": "tsx src/03-verify-withdraw-prepare.ts",
+    "withdraw-final": "tsx src/04-withdraw-final.ts",
+    "verify:withdraw-final": "tsx src/04-verify-withdraw-final.ts",
+    "verify:final": "tsx src/05-verify-final.ts",
+    "security-fixture": "tsx src/02-deposit.ts --security-fixture && tsx src/03-withdraw-prepare.ts --security-fixture"
+  }
+}

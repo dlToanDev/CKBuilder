@@ -1,0 +1,12 @@
+{
+  "txHash": "0x421a86a195598d3656f67d95ac9a2a1e138f3932aa9f0c0adf714f1504c3a914",
+  "outputIndex": 0,
+  "depositOutPoint": {
+    "txHash": "0x018ce992f56868f1629e3324e106aa314269da031c7d4ba7a08aa9e9335fd995",
+    "index": 0
+  },
+  "depositBlockHash": "0x75c72b8dd725f9685b7f890528888bc5fc27cde142331c8742ab31839dbd4dd0",
+  "depositBlockNumber": "346113",
+  "capacity": "20000000000",
+  "fee": "638"
+}

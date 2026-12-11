@@ -1,0 +1,90 @@
+{
+  "lesson": "04",
+  "step": "01",
+  "title": "NERVOS DAO ENVIRONMENT & CONFIGURATION",
+  "generatedAt": "2026-12-11T03:35:01.378Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Local Devnet identity",
+      "status": "PASS"
+    },
+    {
+      "name": "RPC calculate_dao_maximum_withdraw (Experiment)",
+      "status": "PASS"
+    },
+    {
+      "name": "RPC estimate_cycles + indexer",
+      "status": "PASS"
+    },
+    {
+      "name": "DAO cell dep live",
+      "status": "PASS"
+    },
+    {
+      "name": "DAO code hash = genesis cell type hash",
+      "status": "PASS"
+    },
+    {
+      "name": "dao field decode/encode round trip",
+      "status": "PASS"
+    },
+    {
+      "name": "AR >= 1.0 (genesis 10^16)",
+      "status": "PASS"
+    },
+    {
+      "name": "Cell data decode",
+      "status": "PASS"
+    },
+    {
+      "name": "Non-8-byte data rejected (client)",
+      "status": "PASS"
+    },
+    {
+      "name": "Deposit >= occupied capacity",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "identity": {
+      "chain": "ckb_dev",
+      "genesisHash": "0xb15fa8a50781f3a8bf84759682e2ce4027b7ae5361df45e8b68855ee413104be",
+      "tipNumber": "346491",
+      "epoch": "192 1691/1800",
+      "nodeVersion": "0.208.0 (585395c 2026-07-14)"
+    },
+    "tip": {
+      "number": "0x5497b",
+      "epoch": "192 1691/1800",
+      "dao": "0xf053ddab6923810d26e1bc2633f92300703a4864eea71300009119aeabf20607",
+      "decoded": {
+        "c": "973097931250684912",
+        "ar": "10125622273433894",
+        "s": "5532666884012656",
+        "u": "506358827300000000"
+      }
+    },
+    "daoScript": {
+      "codeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+      "hashType": "type",
+      "cellDep": {
+        "outPoint": {
+          "txHash": "0x1bb87da347a776a927ab6593e1e10304ca195f8e24279f039008d5e3115b1bf7",
+          "index": "2"
+        },
+        "depType": "code"
+      }
+    },
+    "occupied": {
+      "bytes": 102,
+      "shannons": "10200000000"
+    },
+    "depositor": {
+      "account": 7,
+      "lockArgs": "0x532bfb946e4b108d14758ca38e6e3b4af6801996",
+      "balance": "4199937500468998",
+      "planned": "1000000000000"
+    }
+  }
+}

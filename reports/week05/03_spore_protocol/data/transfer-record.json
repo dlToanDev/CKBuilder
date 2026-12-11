@@ -1,0 +1,16 @@
+{
+  "sporeId": "0x51fd233cf0a65c7d4a4690b75db8bdb3176346612e23fafd5ca3579123785462",
+  "txHash": "0x331fb51febc6762261ad0f34e92b72f4c8bb1b0f497501b25279f93e0c4e80b9",
+  "outputIndex": 0,
+  "fromAccount": 5,
+  "toAccount": 6,
+  "fromLockArgs": "0x0df9552f53d51a378aba267bc858dada447e8400",
+  "toLockArgs": "0x683188bb29502ba6e702b7c650cc80707c3f8b4b",
+  "previousOutPoint": {
+    "txHash": "0x4f1c4a5e5a65a1803c0f85f58960032d01f774535900a535f98b6e87f06c5338",
+    "index": 1
+  },
+  "inputsCapacity": "4199949999995539",
+  "outputsCapacity": "4199949999994437",
+  "fee": "1102"
+}

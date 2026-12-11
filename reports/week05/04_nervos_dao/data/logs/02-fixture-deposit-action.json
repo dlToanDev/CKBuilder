@@ -1,0 +1,14 @@
+{
+  "lesson": "04",
+  "step": "02",
+  "title": "DAO SECURITY FIXTURE DEPOSIT (ACTION)",
+  "generatedAt": "2026-12-11T02:37:16.939Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Deposit committed",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {}
+}

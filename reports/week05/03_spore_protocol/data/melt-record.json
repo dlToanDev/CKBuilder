@@ -1,0 +1,15 @@
+{
+  "sporeId": "0x51fd233cf0a65c7d4a4690b75db8bdb3176346612e23fafd5ca3579123785462",
+  "txHash": "0x732840575ddd232efdc68d3f5f90efa263db03d99d720757ac38fbe2d23d316d",
+  "ownerAccount": 6,
+  "ownerLockArgs": "0x683188bb29502ba6e702b7c650cc80707c3f8b4b",
+  "meltedOutPoint": {
+    "txHash": "0x331fb51febc6762261ad0f34e92b72f4c8bb1b0f497501b25279f93e0c4e80b9",
+    "index": 0
+  },
+  "sporeCapacity": "25600000000",
+  "ownerPlainInputs": "0",
+  "ownerOutputs": "25599999355",
+  "fee": "645",
+  "netRecovered": "25599999355"
+}

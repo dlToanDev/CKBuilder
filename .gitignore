@@ -50,3 +50,6 @@ Desktop.ini
 !.env.*.example
 !.env.sample
 !.env.template
+
+# Keep small evidence logs that lesson READMEs cite
+!reports/week05/04_nervos_dao/data/logs/devnet-progression.log

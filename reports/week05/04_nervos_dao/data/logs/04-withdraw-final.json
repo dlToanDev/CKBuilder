@@ -1,0 +1,56 @@
+{
+  "lesson": "04",
+  "step": "04",
+  "title": "DAO WITHDRAW PHASE 2 & CAPACITY RECOVERY (VERIFY)",
+  "generatedAt": "2026-12-11T03:36:44.894Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "Phase 2 committed",
+      "status": "PASS",
+      "detail": "committed"
+    },
+    {
+      "name": "Withdrawing cell consumed",
+      "status": "PASS"
+    },
+    {
+      "name": "Since = minimal absolute epoch",
+      "status": "PASS"
+    },
+    {
+      "name": "Header deps = [deposit, phase 1]",
+      "status": "PASS"
+    },
+    {
+      "name": "Received = principal + compensation - fee",
+      "status": "PASS"
+    },
+    {
+      "name": "Output 0 is plain CKB to depositor",
+      "status": "PASS"
+    },
+    {
+      "name": "Output 0 live or spent by a committed tx",
+      "status": "PASS",
+      "detail": "spent later by 0x421a86a195598d36... (block 346116)"
+    }
+  ],
+  "evidence": {
+    "claim": {
+      "record": {
+        "txHash": "0x59d3cf631d05f089b76b380af8674495b2b966ca5ae7f08c618ae797e6147a4b",
+        "since": "0x20070804cd0000bd",
+        "claimEpoch": "189 1229/1800",
+        "principal": "1000000000000",
+        "maxWithdraw": "1000000473402",
+        "compensation": "473402",
+        "fee": "468",
+        "received": "1000000472934"
+      },
+      "block": "346095",
+      "received": "1000000472934",
+      "fee": "468"
+    }
+  }
+}

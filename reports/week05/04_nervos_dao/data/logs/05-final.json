@@ -1,0 +1,246 @@
+{
+  "lesson": "04",
+  "step": "05",
+  "title": "NERVOS DAO SECURITY & FINAL VERIFICATION",
+  "generatedAt": "2026-12-11T03:37:23.274Z",
+  "finalStatus": "PASS",
+  "checks": [
+    {
+      "name": "D0 Control: valid deposit",
+      "status": "PASS",
+      "detail": "accepted, 1662044 cycles"
+    },
+    {
+      "name": "D1 Non-zero data on new DAO cell",
+      "status": "PASS",
+      "detail": "Outputs[0].Type code -19 ERROR_NEWLY_CREATED_CELL"
+    },
+    {
+      "name": "D2 Data not 8 bytes",
+      "status": "PASS",
+      "detail": "Outputs[0].Type code -4 ERROR_SYSCALL"
+    },
+    {
+      "name": "P0 Control: valid phase 1",
+      "status": "PASS",
+      "detail": "accepted, 1644164 cycles"
+    },
+    {
+      "name": "P1 Withdrawing capacity != deposit",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -20 ERROR_INVALID_WITHDRAWING_CELL"
+    },
+    {
+      "name": "P2 Missing deposit header dep",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code 2"
+    },
+    {
+      "name": "P3 Wrong deposit block number",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -20 ERROR_INVALID_WITHDRAWING_CELL"
+    },
+    {
+      "name": "W0 Premature withdrawal (pool check)",
+      "status": "PASS",
+      "detail": "TransactionFailedToVerify: Immature"
+    },
+    {
+      "name": "W1 Since below deposit+180 epochs",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -17 ERROR_INCORRECT_SINCE"
+    },
+    {
+      "name": "W2 Since not an absolute epoch",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -17 ERROR_INCORRECT_SINCE"
+    },
+    {
+      "name": "W3 Wrong header index in witness",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -14 ERROR_INVALID_WITHDRAW_BLOCK"
+    },
+    {
+      "name": "W4 Deposit header missing from header_deps",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -14 ERROR_INVALID_WITHDRAW_BLOCK"
+    },
+    {
+      "name": "W5 Unauthorized withdrawal (wrong key)",
+      "status": "PASS",
+      "detail": "Inputs[0].Lock code -31 ERROR_PUBKEY_BLAKE160_HASH"
+    },
+    {
+      "name": "W7 Control: valid claim (script level)",
+      "status": "PASS",
+      "detail": "accepted, 1657771 cycles"
+    },
+    {
+      "name": "W6 Output above max withdraw",
+      "status": "PASS",
+      "detail": "Inputs[0].Type code -15 ERROR_INCORRECT_CAPACITY"
+    },
+    {
+      "name": "A1 Integer formula = node RPC",
+      "status": "PASS"
+    },
+    {
+      "name": "O1 Deposit committed",
+      "status": "PASS",
+      "detail": "block 16629"
+    },
+    {
+      "name": "O2 Phase 1 committed",
+      "status": "PASS",
+      "detail": "block 16642"
+    },
+    {
+      "name": "O3 Fixture deposit untouched (live)",
+      "status": "PASS"
+    },
+    {
+      "name": "O4 Phase 2 committed",
+      "status": "PASS"
+    }
+  ],
+  "evidence": {
+    "w0": {
+      "accepted": false,
+      "message": "{\"code\":-302,\"message\":\"TransactionFailedToVerify: Verification failed Transaction(Immature(Inputs[0]): the transaction is immature because of the since requirement)\",\"data\":\"Verification(Error { kind: Transaction, inner: Immature(Inputs[0]): the transaction is immature because of the since requirement })\"}"
+    },
+    "results": {
+      "d0": {
+        "accepted": true,
+        "cycles": "1662044"
+      },
+      "d1": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Outputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -19,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code -19 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-19 })"
+      },
+      "d2": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Outputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -4,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Outputs[0].Type, cause: ValidationFailure: see error code -4 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-4 })"
+      },
+      "p0": {
+        "accepted": true,
+        "cycles": "1644164"
+      },
+      "p1": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -20,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -20 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-20 })"
+      },
+      "p2": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": 2,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code 2 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#2 })"
+      },
+      "p3": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -20,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -20 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-20 })"
+      },
+      "w1": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -17,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -17 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-17 })"
+      },
+      "w2": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -17,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -17 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-17 })"
+      },
+      "w3": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -14,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -14 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-14 })"
+      },
+      "w4": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -14,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -14 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-14 })"
+      },
+      "w5": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Lock",
+        "sourceIndex": "0",
+        "errorCode": -31,
+        "scriptCodeHash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Lock, cause: ValidationFailure: see error code -31 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8.html#-31 })"
+      },
+      "w6": {
+        "accepted": false,
+        "kind": "script",
+        "source": "Inputs[0].Type",
+        "sourceIndex": "0",
+        "errorCode": -15,
+        "scriptCodeHash": "0x82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e",
+        "message": "Client request error TransactionFailedToVerify: Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -15 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/82d76d1b75fe2fd9a27dfbaa65a039221a380d76c926f378d3f81cf3e7e13f2e.html#-15 })"
+      },
+      "w7": {
+        "accepted": true,
+        "cycles": "1657771"
+      }
+    },
+    "phase2Target": {
+      "txHash": "0x421a86a195598d3656f67d95ac9a2a1e138f3932aa9f0c0adf714f1504c3a914",
+      "outputIndex": 0,
+      "depositOutPoint": {
+        "txHash": "0x018ce992f56868f1629e3324e106aa314269da031c7d4ba7a08aa9e9335fd995",
+        "index": 0
+      },
+      "depositBlockHash": "0x75c72b8dd725f9685b7f890528888bc5fc27cde142331c8742ab31839dbd4dd0",
+      "depositBlockNumber": "346113",
+      "capacity": "20000000000",
+      "fee": "638"
+    },
+    "compensation": {
+      "local": {
+        "max": "1000000473402",
+        "compensation": "473402",
+        "counted": "989800000000"
+      },
+      "rpcMax": "1000000473402",
+      "remainder": "9910938104452828"
+    }
+  }
+}

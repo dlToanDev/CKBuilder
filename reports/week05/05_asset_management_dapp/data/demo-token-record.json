@@ -1,0 +1,12 @@
+{
+  "txHash": "0x5b6e706242101f1cc98b377004b311c72ee368ad1604eeee68c077a438611bc3",
+  "typeHash": "0xd04517678412232755c04cdd05e6738864952271878f52ed51d558f812a8f3aa",
+  "args": "0x335cbbb35e2475293aa2b813c9a841532d17448175b89b5851cc31d696ec1b5600000000",
+  "owner": "0x3982ac2f4893dfcac091ef795bb778cc2a25edd9",
+  "rawSupply": "100000000000000",
+  "symbol": "DEMO",
+  "name": "CKBuilder dApp Demo Token",
+  "decimals": 8,
+  "supply": "1000000",
+  "account": 8
+}

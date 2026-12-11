@@ -1,0 +1,7 @@
+{
+  "txHash": "0x619225da8a471fd7bce8c28cd0829968144ef1dbce421a032a426b5532431d84",
+  "sporeId": "0x82842abe4aac2163228d2e6fe243f2d70c21e57f8d07c75dbfa02e4b97c4e830",
+  "ownerLockArgs": "0x9d1edebedf8f026c0d597c4c5cd3f45dec1f7557",
+  "releasedCapacity": "25000000000",
+  "unauthorizedMeltRejected": true
+}
