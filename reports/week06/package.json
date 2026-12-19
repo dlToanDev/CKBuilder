@@ -1,0 +1,31 @@
+{
+  "name": "week06-fiber-network",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Week 06 - Fiber Network practice on a local Fiber Forge devnet",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "network:setup": "tsx scripts/setup-network.ts",
+    "network:reset": "tsx scripts/reset-network.ts",
+    "demo:01": "tsx 01_fiber_topology/src/topology.ts",
+    "demo:02": "tsx 02_payment_service/src/demo.ts",
+    "demo:03": "tsx 03_liquidity_fees/src/demo.ts",
+    "demo:04": "tsx 04_payment_reliability/src/demo.ts",
+    "demo:05": "tsx 05_order_payment/src/demo.ts",
+    "demo:06": "tsx 06_fiber_checkout/src/server.ts",
+    "data:reset": "tsx scripts/reset-data.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/unit/*.test.ts",
+    "test:devnet": "node --import tsx --test --test-concurrency=1 tests/devnet/*.test.ts"
+  }
+}

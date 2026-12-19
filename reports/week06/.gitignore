@@ -1,0 +1,8 @@
+node_modules/
+.env
+# Runtime order stores written by lessons 05 and 06
+data/
+
+# Scratch files accidentally created while running npm commands
+/tsx
+/week06-fiber-network@*

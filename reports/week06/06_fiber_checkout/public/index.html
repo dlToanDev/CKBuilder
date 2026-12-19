@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiber Checkout Playground</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Fiber Checkout Playground</h1>
+    <p class="note">Local Devnet only. Payments use test CKB on a Fiber Forge network.</p>
+
+    <section class="box">
+      <h2 id="product-name">Loading product…</h2>
+      <p>Price: <strong id="product-price">-</strong></p>
+      <button id="create-order" disabled>Create Order</button>
+    </section>
+
+    <section class="box" id="checkout" hidden>
+      <dl>
+        <dt>Order ID</dt><dd id="order-id"></dd>
+        <dt>Payment status</dt><dd id="order-status"></dd>
+        <dt>Payment hash</dt><dd id="payment-hash" class="mono"></dd>
+        <dt>Invoice expires</dt><dd id="invoice-expires"></dd>
+      </dl>
+
+      <label for="invoice">Invoice</label>
+      <textarea id="invoice" rows="4" readonly></textarea>
+      <div class="row">
+        <button id="copy-invoice">Copy Invoice</button>
+        <span id="copy-result" class="muted"></span>
+      </div>
+
+      <img id="qr" alt="QR code of the Fiber invoice" width="220" height="220">
+
+      <div class="row">
+        <button id="check-payment">Check Payment</button>
+      </div>
+
+      <div id="devnet-pay-box" class="devnet" hidden>
+        <p><strong>Devnet test payment.</strong> Asks the backend to pay this invoice from Alice's
+          devnet node (node0). It does not mark the order paid by itself: the order is updated
+          only after the merchant node confirms the invoice.</p>
+        <button id="devnet-pay">Pay with Devnet node (Alice)</button>
+      </div>
+    </section>
+
+    <section class="box" id="paid" hidden>
+      <h2>Payment status: PAID</h2>
+      <dl>
+        <dt>Order ID</dt><dd id="paid-order-id"></dd>
+        <dt>Product</dt><dd id="paid-product"></dd>
+        <dt>Payment hash</dt><dd id="paid-hash" class="mono"></dd>
+        <dt>Amount</dt><dd id="paid-amount"></dd>
+        <dt>Network</dt><dd id="paid-network"></dd>
+        <dt>Paid at</dt><dd id="paid-at"></dd>
+        <dt>Verified by</dt><dd>Merchant Fiber node (get_invoice status: <span id="paid-invoice-status"></span>)</dd>
+      </dl>
+      <button id="new-order">New Order</button>
+    </section>
+
+    <p id="message" class="message" role="status"></p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
