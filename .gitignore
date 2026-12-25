@@ -1,6 +1,10 @@
 # Dependencies and package cache
 node_modules/
 .pnpm-store/
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
 
 # Build outputs and tool cache
 dist/
@@ -12,11 +16,35 @@ coverage/
 .cache/
 .eslintcache
 .stylelintcache
+.parcel-cache/
+.turbo/
+.rollup.cache/
+
+# Generated test and coverage reports
+.nyc_output/
+playwright-report/
+test-results/
+blob-report/
+
+# Compiled objects and profiling output
+*.o
+*.obj
+*.rlib
+*.rmeta
+*.debug
+*.profraw
+*.profdata
+*.gcda
+*.gcno
 
 # Python environment and bytecode
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Logs
 *.log
@@ -25,11 +53,17 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.pid.lock
 
 # Local editor settings and operating-system files
 .vscode/
 .idea/
+.claude/settings.local.json
+.cursor/*.local.*
 .DS_Store
+._*
 Thumbs.db
 Desktop.ini
 
@@ -42,6 +76,28 @@ Desktop.ini
 *.swp
 *.swo
 *~
+.tmp/
+tmp/
+temp/
+
+# Local archives and database files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.7z
+*.rar
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
 
 # Local environment configuration; keep shareable templates
 .env
@@ -50,6 +106,10 @@ Desktop.ini
 !.env.*.example
 !.env.sample
 !.env.template
+*.key
+*.pem
+*.p12
+*.pfx
 
 # Keep small evidence logs that lesson READMEs cite
 !reports/week05/04_nervos_dao/data/logs/devnet-progression.log

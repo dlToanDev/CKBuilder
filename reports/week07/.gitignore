@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+# Local SQLite database, logs and pid files written at run time
+data/
+data-backup-*/

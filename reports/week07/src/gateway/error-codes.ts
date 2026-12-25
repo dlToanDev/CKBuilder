@@ -1,0 +1,32 @@
+/** Every error code the API can return. The documentation page renders this same table. */
+export const ERROR_CODES = {
+  INVALID_INPUT: { status: 400, meaning: "The body, a header or a query value failed validation. No invoice was created." },
+  INVALID_JSON: { status: 400, meaning: "The request body is not valid JSON." },
+  CLIENT_KEY_REQUIRED: { status: 400, meaning: "X-Client-Key is missing from a call that needs it." },
+  PAYMENT_REQUIRED: { status: 402, meaning: "Pay the invoice in the response, then repeat the request." },
+  NOT_REQUEST_OWNER: { status: 403, meaning: "The request was created with another client key." },
+  DEMO_PAYER_DISABLED: { status: 403, meaning: "The Devnet demo payer is off in this environment." },
+  FORBIDDEN_ORIGIN: { status: 403, meaning: "The call came from another website or used a non-local host name." },
+  NOT_FOUND: { status: 404, meaning: "Unknown endpoint or request ID." },
+  IDEMPOTENCY_CONFLICT: { status: 409, meaning: "The Idempotency-Key was already used with a different request." },
+  PAYLOAD_MISMATCH: { status: 409, meaning: "The paid request had another body or was for another API." },
+  PAYMENT_HASH_MISMATCH: { status: 409, meaning: "The presented payment hash belongs to another request." },
+  AMOUNT_MISMATCH: { status: 409, meaning: "The invoice amount differs from the price of the request." },
+  INVOICE_MISMATCH: { status: 409, meaning: "The paid invoice is not bound to this request." },
+  INVALID_STATE: { status: 409, meaning: "The request is in a state that does not allow this action." },
+  EXECUTION_IN_PROGRESS: { status: 409, meaning: "The API is running for this request. Try again shortly." },
+  INVOICE_EXPIRED: { status: 410, meaning: "The invoice expired without a payment. Send a new request." },
+  PAYLOAD_TOO_LARGE: { status: 413, meaning: "The request body is larger than 64 KB." },
+  UNSUPPORTED_MEDIA_TYPE: { status: 415, meaning: "The request was not sent as application/json." },
+  RATE_LIMITED: { status: 429, meaning: "Too many requests in one minute." },
+  EXECUTION_FAILED: { status: 500, meaning: "The API failed after payment. Retry the same request; no new payment is needed." },
+  INTERNAL_ERROR: { status: 500, meaning: "Unexpected gateway error. Details are only in the server log." },
+  INSUFFICIENT_LIQUIDITY: { status: 502, meaning: "The payer's channel cannot send this amount." },
+  NO_ROUTE: { status: 502, meaning: "No payment path to the merchant was found." },
+  PAYMENT_FAILED: { status: 502, meaning: "The payment failed. The invoice can still be paid until it expires." },
+  FIBER_REJECTED: { status: 502, meaning: "A Fiber node refused the call." },
+  FIBER_UNAVAILABLE: { status: 503, meaning: "A Fiber node cannot be reached." },
+  FIBER_TIMEOUT: { status: 504, meaning: "A Fiber node did not answer in time. The payment outcome may be unknown." },
+} as const satisfies Record<string, { status: number; meaning: string }>;
+
+export type ErrorCode = keyof typeof ERROR_CODES;

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-canvas: #f8f9fb;
+  --color-surface: #ffffff;
+  --color-ink: #111827;
+  --color-muted: #667085;
+  --color-line: #e4e7ec;
+  --color-accent: #2563eb;
+  --color-accent-soft: #eff4ff;
+  --color-good: #15803d;
+  --color-good-soft: #edf9f1;
+  --color-warn: #b45309;
+  --color-warn-soft: #fef6e7;
+  --color-bad: #dc2626;
+  --color-bad-soft: #fef1f1;
+  --color-quiet: #7c8799;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-sm text-ink antialiased;
+  }
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+  code,
+  pre,
+  textarea,
+  .font-mono {
+    font-variant-ligatures: none;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .field {
+    @apply h-9 rounded-md border border-line bg-surface px-3 text-sm outline-offset-0 placeholder:text-quiet;
+  }
+  .th {
+    @apply border-b border-line bg-canvas px-4 py-2 text-left text-xs font-medium whitespace-nowrap text-muted;
+  }
+  .td {
+    @apply border-b border-line px-4 py-2.5 whitespace-nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
